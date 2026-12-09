@@ -1,0 +1,8 @@
+#!/bin/sh
+
+/home/vboxuser/Qt/6.12.1/gcc_64/libexec/qt-android-runner.py \
+    --adb "/home/vboxuser/Android/Sdk/platform-tools/adb" \
+    --build-path "/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler" \
+    --apk "/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/appControllerHandler.apk" \
+    "$@"
+

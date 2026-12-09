@@ -1,0 +1,7 @@
+module ControllerHandler
+export 254.254
+typeinfo appControllerHandler.qmltypes
+prefer :/qt/qml/ControllerHandler/
+Main 254.0 Main.qml
+depends QtQuick
+

@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGETS "appControllerHandler")
+set(__QT_DEPLOY_TARGET_appControllerHandler_FILE "/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/libappControllerHandler_arm64-v8a.so")
+set(__QT_DEPLOY_TARGET_appControllerHandler_TYPE MODULE_LIBRARY)

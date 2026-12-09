@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "org.qtproject.example.appControllerHandler-debug-11:/xml_qtprovider_paths.xml.flat",
+        "source": "org.qtproject.example.appControllerHandler-java-14:/xml/qtprovider_paths.xml"
+    },
+    {
+        "merged": "org.qtproject.example.appControllerHandler-debug-11:/xml-v30_qtprovider_paths.xml.flat",
+        "source": "org.qtproject.example.appControllerHandler-java-14:/xml-v30/qtprovider_paths.xml"
+    }
+]

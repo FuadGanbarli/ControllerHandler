@@ -1,0 +1,7 @@
+--resource
+/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/.qt/rcc/qmake_ControllerHandler.qrc
+--resource
+/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/.qt/rcc/appControllerHandler_raw_qml_0.qrc
+--resource
+/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/.qt/rcc/appControllerHandler_raw_res_0.qrc
+/qt/qml/ControllerHandler/Main.qml

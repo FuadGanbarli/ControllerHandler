@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.qtproject.example.appControllerHandler"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+8-->INJECTED
+9        android:minSdkVersion="28"
+9-->INJECTED
+10        android:targetSdkVersion="37" />
+10-->INJECTED
+11
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:3:5-80
+12-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:3:22-76
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:4:5-68
+13-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:4:22-64
+14    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+14-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:5:5-82
+14-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:5:22-78
+15
+16    <supports-screens
+16-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:6:5-135
+17        android:anyDensity="true"
+17-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:6:23-48
+18        android:largeScreens="true"
+18-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:6:49-76
+19        android:normalScreens="true"
+19-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:6:77-105
+20        android:smallScreens="true" />
+20-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:6:106-133
+21
+22    <permission
+22-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+23        android:name="org.qtproject.example.appControllerHandler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="org.qtproject.example.appControllerHandler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- %%INSERT_FEATURES -->
+26-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+27    <application
+27-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:8:5-20:19
+28        android:name="org.qtproject.qt.android.bindings.QtApplication"
+28-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:8:134-196
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.17.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/092804f1fc6a26866c856623c89f7cd8/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:enableOnBackInvokedCallback="true"
+31-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:8:18-60
+32        android:extractNativeLibs="false"
+32-->INJECTED
+33        android:hardwareAccelerated="true"
+33-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:8:61-95
+34        android:label="appControllerHandler" >
+34-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:8:97-133
+35        <activity
+35-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:9-16:20
+36            android:name="org.qtproject.qt.android.bindings.QtActivity"
+36-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:281-340
+37            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+37-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:19-188
+38            android:exported="true"
+38-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:189-212
+39            android:label="appControllerHandler"
+39-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:213-249
+40            android:launchMode="singleTop"
+40-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:250-280
+41            android:screenOrientation="unspecified" >
+41-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:9:341-380
+42            <intent-filter>
+42-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:10:13-13:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:11:17-68
+43-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:11:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:12:17-76
+45-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:12:27-74
+46            </intent-filter>
+47
+48            <meta-data
+48-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:14:13-98
+49                android:name="android.app.lib_name"
+49-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:14:24-59
+50                android:value="appControllerHandler" />
+50-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:14:60-96
+51            <meta-data
+51-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:15:13-79
+52                android:name="android.app.arguments"
+52-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:15:24-60
+53                android:value="" />
+53-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:15:61-77
+54        </activity>
+55
+56        <provider
+56-->INJECTED
+57            android:name="androidx.core.content.FileProvider"
+57-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:17:129-178
+58            android:authorities="org.qtproject.example.appControllerHandler.qtprovider"
+58-->INJECTED
+59            android:exported="false"
+59-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:17:69-93
+60            android:grantUriPermissions="true" >
+60-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:17:94-128
+61            <meta-data
+61-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:18:13-117
+62                android:name="android.support.FILE_PROVIDER_PATHS"
+62-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:18:24-74
+63                android:resource="@xml/qtprovider_paths" />
+63-->/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/AndroidManifest.xml:18:75-115
+64        </provider>
+65        <provider
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:25:13-67
+67            android:authorities="org.qtproject.example.appControllerHandler.androidx-startup"
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <receiver
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+75            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+76            android:directBootAware="false"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+77            android:enabled="true"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+78            android:exported="true"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+79            android:permission="android.permission.DUMP" >
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+81                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+84                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+85            </intent-filter>
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+87                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+90                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/vboxuser/.gradle/caches/9.5.1/transforms/47e4228a4a42df5cc9c25b772798cc1f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+91            </intent-filter>
+92        </receiver>
+93    </application>
+94
+95</manifest>

@@ -1,0 +1,331 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-432573526b6d7143e732.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ControllerHandler",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "_qt_internal_apk_dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-_qt_internal_apk_dependencies-Debug-a3831272a1ae283c0cbc.json",
+					"name" : "_qt_internal_apk_dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aab-Debug-8f25cbd818d018a06fda.json",
+					"name" : "aab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aar-Debug-6243b83eba7728545950.json",
+					"name" : "aar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-70cb869124e05c51702e.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-ab9af9cb0f7f5907f2fa.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-9a1676a7739583494481.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-4d0c70120ecd61a0f085.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-cda4882603ab830999a8.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "apk::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apk-Debug-47822ac5649f5aee0dbf.json",
+					"name" : "apk",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "apk_all::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apk_all-Debug-69ce727e6283aab67fa0.json",
+					"name" : "apk_all",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler-Debug-e6f9ca7ccbc565719f19.json",
+					"name" : "appControllerHandler",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_autogen-Debug-07caa544fe1a024eddee.json",
+					"name" : "appControllerHandler_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_autogen_timestamp_deps-Debug-4f9b6911efbb0d6f65a2.json",
+					"name" : "appControllerHandler_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_copy_apk_dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_copy_apk_dependencies-Debug-ecd8423e5bdf1f218d09.json",
+					"name" : "appControllerHandler_copy_apk_dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_copy_qml-Debug-11faea03d69c65232095.json",
+					"name" : "appControllerHandler_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_copy_res-Debug-6a1792e5629922ea0f63.json",
+					"name" : "appControllerHandler_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_generate_qmlls_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_generate_qmlls_ini_file-Debug-fd3f057651a3f75d761f.json",
+					"name" : "appControllerHandler_generate_qmlls_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_make_aab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_make_aab-Debug-6779544a6fd7c98cd0cf.json",
+					"name" : "appControllerHandler_make_aab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_make_aar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_make_aar-Debug-1694ff36f8cd5106a482.json",
+					"name" : "appControllerHandler_make_aar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_make_apk::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_make_apk-Debug-11c6f9a9c919dae4c6e0.json",
+					"name" : "appControllerHandler_make_apk",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_prepare_apk_dir::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_prepare_apk_dir-Debug-603dcfdb25aaddeabd54.json",
+					"name" : "appControllerHandler_prepare_apk_dir",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_qmlimportscan-Debug-e94381a7b79bbde8d495.json",
+					"name" : "appControllerHandler_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_qmllint-Debug-372fe7ed21bcba0fd5b4.json",
+					"name" : "appControllerHandler_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_qmllint_json-Debug-5529b077c17ee68e246a.json",
+					"name" : "appControllerHandler_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_qmllint_module-Debug-316b64903ba4d7f72618.json",
+					"name" : "appControllerHandler_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appControllerHandler_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appControllerHandler_qmltyperegistration-Debug-48117c03ebb7d2331696.json",
+					"name" : "appControllerHandler_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-7560a06bdc8ebbd06ec3.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-6efd0e3e989cde66fe42.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-2f8f95ac099c51b4db3c.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appControllerHandler_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appControllerHandler_aotstats_target-Debug-eb7a4fa4ad4e75faf151.json",
+					"name" : "module_appControllerHandler_aotstats_target",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qt_internal_plugins::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qt_internal_plugins-Debug-d106a1d05275969103ca.json",
+					"name" : "qt_internal_plugins",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug",
+		"source" : "/home/vboxuser/Downloads/ControllerHandlerAndroid"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
