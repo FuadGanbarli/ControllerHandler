@@ -9,6 +9,19 @@ set(QT_QML_GENERATE_QMLLS_INI ON)
 find_package(Qt6 REQUIRED COMPONENTS Quick)
 qt_standard_project_setup(REQUIRES 6.8)
 
+qt_add_executable(appControllerHandler
+    main.cpp
+    controllerhandler.h
+    controllerhandler.cpp
+)
+
+qt_add_qml_module(appControllerHandler
+    URI ControllerHandler
+    QML_FILES
+    Main.qml
+    RESOURCES
+    config.json
+)
 
 
 if(NOT ANDROID)
@@ -29,20 +42,6 @@ endif()
 if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/importedcontent/CMakeLists.txt")
     add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/importedcontent")
 endif()
-
-qt_add_executable(appControllerHandler
-    main.cpp
-    controllerhandler.h
-    controllerhandler.cpp
-)
-
-qt_add_qml_module(appControllerHandler
-    URI ControllerHandler
-    QML_FILES
-        Main.qml
-    RESOURCES
-        config.json
-)
 
 set_target_properties(appControllerHandler PROPERTIES
     MACOSX_BUNDLE_BUNDLE_VERSION ${PROJECT_VERSION}

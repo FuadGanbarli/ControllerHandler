@@ -23,7 +23,7 @@ JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM *vm, void *)
     JNIEnv *env;
     if (vm->GetEnv(reinterpret_cast<void **>(&env), JNI_VERSION_1_6) != JNI_OK)
         return JNI_ERR;
-    jclass cls = env->FindClass("com/example/controller/MyActivity");
+    jclass cls = env->FindClass("com/example/controller/GamepadActivity");
     if (!cls)
         return JNI_ERR;
     static const JNINativeMethod methods[] = {
@@ -33,12 +33,12 @@ JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM *vm, void *)
     return JNI_VERSION_1_6;
 }
 #endif
-// -----------------------------------------------------------------------
+
 
 void controllerhandler::readjson()
 {
 #ifdef Q_OS_ANDROID
-    QString filePath = ":/config.json";   // Qt resursu (aşağıdakı qeydə bax)
+    QString filePath = ":/config.json";
 #else
     QString filePath = "C:/Users/ASUS/Documents/ControllerHandler/config.json";
 #endif
