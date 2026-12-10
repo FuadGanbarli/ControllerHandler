@@ -1,1 +1,0 @@
-/home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/appControllerHandler_autogen/include/../EWIEGA46WW/moc_controllerhandler.cpp.json

@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/ControllerHandler/">
-    <file alias="Main.qml">/home/vboxuser/Downloads/ControllerHandlerAndroid/Main.qml</file>
-  </qresource>
-</RCC>
-

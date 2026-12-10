@@ -1,9 +1,0 @@
-org.qtproject.example.appControllerHandler-pngs-0 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/build/generated/res/pngs/debug
-org.qtproject.example.appControllerHandler-updated_navigation_xml-1 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/build/generated/updated_navigation_xml/debug
-org.qtproject.example.appControllerHandler-packageDebugResources-2 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-org.qtproject.example.appControllerHandler-packageDebugResources-3 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-org.qtproject.example.appControllerHandler-debug-4 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/build/intermediates/merged_res/debug/mergeDebugResources
-org.qtproject.example.appControllerHandler-android-build-appControllerHandler-5 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/res
-org.qtproject.example.appControllerHandler-debug-6 /home/vboxuser/Downloads/ControllerHandlerAndroid/build/Qt_6_12_1_for_Android_arm64_v8a_Debug/android-build-appControllerHandler/src/debug/res
-org.qtproject.example.appControllerHandler-java-7 /home/vboxuser/Qt/6.12.1/android_arm64_v8a/src/android/java/res
-gradleHome-0 /home/vboxuser/.gradle
