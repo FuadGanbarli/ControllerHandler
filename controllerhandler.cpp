@@ -4,7 +4,6 @@
 #include <QJsonObject>
 #include <QDebug>
 
-// ---------------- Android: Java-dan gələn ox dəyərləri ----------------
 #ifdef Q_OS_ANDROID
 #include <jni.h>
 #include <atomic>
@@ -40,7 +39,7 @@ void controllerhandler::readjson()
 #ifdef Q_OS_ANDROID
     QString filePath = ":/config.json";
 #else
-    QString filePath = "C:/Users/ASUS/Documents/ControllerHandler/config.json";
+    QString filePath = "ControllerHandler/config.json";
 #endif
     QFile File(filePath);
     if (File.open(QIODevice::ReadOnly)) {
