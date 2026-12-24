@@ -39,6 +39,18 @@ if(NOT ANDROID)
     FetchContent_MakeAvailable(SDL3)
 endif()
 
+if (ANDROID)
+    include(FetchContent)
+    FetchContent_Declare(
+        android_openssl
+        DOWNLOAD_EXTRACT_TIMESTAMP true
+        URL https://github.com/KDAB/android_openssl/archive/refs/heads/master.zip
+    )
+    FetchContent_MakeAvailable(android_openssl)
+    include(${android_openssl_SOURCE_DIR}/android_openssl.cmake)
+    add_android_openssl_libraries(appControllerHandler)
+endif()
+
 if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/importedcontent/CMakeLists.txt")
     add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/importedcontent")
 endif()
